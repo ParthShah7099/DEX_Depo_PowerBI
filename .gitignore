@@ -1,0 +1,14 @@
+.DS_Store
+*.pbix.autosave
+.vscode/y
+# Power BI
+*.pbix.autosave
+
+# Mac files
+.DS_Store
+
+# Python
+__pycache__/
+
+# VSCode
+.vscode/
